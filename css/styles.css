@@ -374,3 +374,5 @@ main{overflow-x:clip}
 .price--hot::after{inset:-2px;padding:2px;z-index:0;pointer-events:none;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
 .price--hot>*{position:relative;z-index:1}
 .price--hot::before{z-index:2}
+.cookie .cookie__no{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.35)}
+.cookie .cookie__no:hover{border-color:#fff}

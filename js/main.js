@@ -175,9 +175,15 @@
     w.dataLayer = w.dataLayer || [];
     w.gtag = function () { w.dataLayer.push(arguments); };
     w.gtag('js', new Date());
-    w.gtag('config', GA, { anonymize_ip: true });
     var s = d.createElement('script'); s.async = true;
-    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA; d.head.appendChild(s);
+    if (GA.indexOf('GTM-') === 0) {
+      // Etiqueta de Google (contenedor) tal como la entrega Analytics
+      s.src = 'https://www.googletagmanager.com/gtm.js?id=' + GA;
+    } else {
+      w.gtag('config', GA, { anonymize_ip: true });
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA;
+    }
+    d.head.appendChild(s);
   }
   if (choice === 'all') loadGA();
   try { if (ck && !choice) setTimeout(function () { ck.classList.add('show'); }, 1500); } catch (e) {}
