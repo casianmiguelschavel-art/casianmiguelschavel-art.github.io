@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://schaveldesign.es/sitemap.xml
+Sitemap: https://casianmiguelschavel-art.github.io/sitemap.xml
