@@ -376,3 +376,4 @@ main{overflow-x:clip}
 .price--hot::before{z-index:2}
 .cookie .cookie__no{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.35)}
 .cookie .cookie__no:hover{border-color:#fff}
+.brand img{filter:drop-shadow(0 0 10px rgba(47,107,255,.55))}
