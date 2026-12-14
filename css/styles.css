@@ -377,3 +377,10 @@ main{overflow-x:clip}
 .cookie .cookie__no{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.35)}
 .cookie .cookie__no:hover{border-color:#fff}
 .brand img{filter:drop-shadow(0 0 10px rgba(47,107,255,.55))}
+
+/* Portfolio */
+.project{padding:0 0 1.6rem}
+.project>*:not(.project__img){margin-left:1.6rem;margin-right:1.6rem}
+.project__img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:top;border-bottom:1px solid var(--line);margin-bottom:1.3rem;transition:transform .5s var(--ease)}
+.project:hover .project__img{transform:scale(1.03)}
+.project__tag{display:inline-block;font-family:var(--font-head);font-size:.75rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--cyan);margin-bottom:.5rem}
